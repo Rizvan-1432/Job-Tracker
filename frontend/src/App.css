@@ -1,0 +1,255 @@
+.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 48px) clamp(10px, 2.5vw, 20px);
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+.card {
+  border-radius: 10px;
+  padding: 14px 16px;
+  border: 1px solid #2f2f2f;
+}
+
+.success {
+  background: #112f17;
+  border-color: #1f7a32;
+}
+
+.error {
+  background: #3a1010;
+  border-color: #b13d3d;
+}
+
+.form-grid {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr;
+}
+
+.input {
+  border: 1px solid #3a3a3a;
+  background: #1c1d24;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea.input {
+  min-height: 72px;
+  resize: vertical;
+}
+
+.button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+  min-height: 40px;
+  width: 100%;
+}
+
+.button-secondary {
+  background: #374151;
+}
+
+.button-danger {
+  background: #b91c1c;
+}
+
+.vacancy-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.kanban {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  align-items: start;
+}
+
+.kanban-column {
+  border: 1px solid #2f2f2f;
+  border-radius: 8px;
+  padding: 10px;
+  background: #15161d;
+  min-height: 200px;
+  min-width: 180px;
+}
+
+.kanban-column h3 {
+  margin: 0;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-row .input {
+  flex: 1 1 220px;
+}
+
+.analytics-grid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(110px, 1fr));
+  gap: 8px;
+}
+
+.analytics-item {
+  border: 1px solid #2f2f2f;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #15161d;
+  display: grid;
+  gap: 4px;
+}
+
+.metric-row {
+  margin-top: 8px;
+  display: grid;
+}
+
+.vacancy-item {
+  display: grid;
+  gap: 10px;
+  border: 1px solid #2f2f2f;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #1b1c24;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.small {
+  font-size: 13px;
+  opacity: 0.8;
+  word-break: break-word;
+}
+
+.action-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.action-row .button {
+  flex: 1 1 120px;
+}
+
+.edit-grid {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.link {
+  color: #93c5fd;
+}
+
+@media (max-width: 1024px) {
+  .app {
+    max-width: 100%;
+    padding: 28px 14px;
+    gap: 12px;
+  }
+
+  .analytics-grid {
+    grid-template-columns: repeat(3, minmax(100px, 1fr));
+  }
+
+  .kanban {
+    grid-template-columns: repeat(5, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 12px;
+  }
+
+  .filter-row {
+    align-items: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .filter-row label {
+    width: 100%;
+  }
+
+  .filter-row .input {
+    width: 100%;
+    flex: initial;
+  }
+
+  .analytics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kanban {
+    grid-template-columns: repeat(5, minmax(260px, 1fr));
+    gap: 10px;
+  }
+
+  .action-row .button {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 20px 10px;
+  }
+
+  h1 {
+    font-size: 30px;
+    margin: 12px 0;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kanban {
+    grid-template-columns: 1fr;
+    overflow-x: visible;
+    gap: 8px;
+  }
+
+  .kanban-column {
+    min-width: 0;
+    min-height: auto;
+  }
+
+  .small {
+    font-size: 12px;
+  }
+}
